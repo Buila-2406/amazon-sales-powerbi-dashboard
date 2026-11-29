@@ -1,0 +1,19 @@
+# Power BI Desktop temporary / cache files
+*.pbix~
+*.pbit~
+*.tmp
+~$*
+
+# Windows & macOS OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+._*
+
+# Python / environment artifacts (if data prep scripts are added later)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
