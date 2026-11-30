@@ -77,6 +77,19 @@ amazon-sales-powerbi-dashboard/
 └── README.md
 ```
 
+## Dashboard Screenshots
+
+### Page 1 — Executive Overview
+![Executive Overview](assets/page1.png)
+
+### Page 2 — Geographic & Order Volume Analysis
+![Geographic & Order Volume Analysis](assets/page2.png)
+
+### Page 3 — State-Level Breakdown by Category
+![State-Level Breakdown by Category](assets/page3.png)
+
+---
+
 ## How to Use
 
 1. Clone this repository:
